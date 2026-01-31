@@ -1,3 +1,5 @@
+using CommunityToolkit.Mvvm.ComponentModel;
+
 namespace WpfBindingsLab.ViewModels
 {
     /// <summary>
@@ -6,21 +8,20 @@ namespace WpfBindingsLab.ViewModels
     public class TwoWayBindingViewModel : ViewModelBase
     {
         private string _userName = "Пользователь";
-        private int _age = 25;
-        private bool _isActive = true;
-
         public string UserName
         {
             get => _userName;
             set => SetProperty(ref _userName, value);
         }
 
+        private int _age = 25;
         public int Age
         {
             get => _age;
             set => SetProperty(ref _age, value);
         }
 
+        private bool _isActive = true;
         public bool IsActive
         {
             get => _isActive;

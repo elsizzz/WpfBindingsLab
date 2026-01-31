@@ -1,3 +1,5 @@
+using CommunityToolkit.Mvvm.ComponentModel;
+
 namespace WpfBindingsLab.ViewModels
 {
     /// <summary>
@@ -7,7 +9,6 @@ namespace WpfBindingsLab.ViewModels
     public class OneTimeBindingViewModel : ViewModelBase
     {
         private string _initialValue = "Начальное значение (загружается один раз)";
-
         public string InitialValue
         {
             get => _initialValue;

@@ -1,5 +1,6 @@
 using System;
 using System.Windows.Threading;
+using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace WpfBindingsLab.ViewModels
 {
