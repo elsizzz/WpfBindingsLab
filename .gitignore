@@ -1,0 +1,24 @@
+# Build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.log
+.vs/
+*.vcxproj.user
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+
+# Visual Studio
+*.rsuser
+*.userosscache
+*.sln.docstates
