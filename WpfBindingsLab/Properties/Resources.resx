@@ -114,4 +114,127 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="Main_WindowTitle" xml:space="preserve">
+    <value>Лабораторная работа: MVVM и привязки</value>
+  </data>
+  <data name="Main_LanguageLabel" xml:space="preserve">
+    <value>Язык:</value>
+  </data>
+  <data name="Main_ShowMessageButton" xml:space="preserve">
+    <value>Показать локализованное сообщение</value>
+  </data>
+  <data name="Tabs_DefaultBinding" xml:space="preserve">
+    <value>Привязка по умолчанию</value>
+  </data>
+  <data name="Tabs_TwoWayBinding" xml:space="preserve">
+    <value>Двухсторонняя привязка</value>
+  </data>
+  <data name="Tabs_OneTimeBinding" xml:space="preserve">
+    <value>Одноразовая привязка</value>
+  </data>
+  <data name="Tabs_OneWayBinding" xml:space="preserve">
+    <value>Односторонняя привязка</value>
+  </data>
+  <data name="Tabs_Triggers" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="Default_Title" xml:space="preserve">
+    <value>Привязка по умолчанию (Mode не указан)</value>
+  </data>
+  <data name="Default_Description" xml:space="preserve">
+    <value>Для TextBox по умолчанию используется TwoWay, для TextBlock, Slider и CheckBox - OneWay.</value>
+  </data>
+  <data name="Default_TextLabel" xml:space="preserve">
+    <value>Текст:</value>
+  </data>
+  <data name="Default_NumberLabel" xml:space="preserve">
+    <value>Число:</value>
+  </data>
+  <data name="Default_FlagLabel" xml:space="preserve">
+    <value>Флаг:</value>
+  </data>
+  <data name="Default_FlagContent" xml:space="preserve">
+    <value>Включено</value>
+  </data>
+  <data name="Default_SliderLabel" xml:space="preserve">
+    <value>Слайдер:</value>
+  </data>
+  <data name="TwoWay_Title" xml:space="preserve">
+    <value>Двухсторонняя привязка (TwoWay)</value>
+  </data>
+  <data name="TwoWay_UserNameLabel" xml:space="preserve">
+    <value>Имя (TextBox, TwoWay):</value>
+  </data>
+  <data name="TwoWay_UserNameMirrorDescription" xml:space="preserve">
+    <value>То же UserName (TextBlock, OneWay, только чтение):</value>
+  </data>
+  <data name="TwoWay_AgeLabel" xml:space="preserve">
+    <value>Возраст (Slider):</value>
+  </data>
+  <data name="TwoWay_AgeDisplayFormat" xml:space="preserve">
+    <value>Возраст: {0} лет</value>
+  </data>
+  <data name="TwoWay_ActiveCheckBoxText" xml:space="preserve">
+    <value>Активен (IsActive)</value>
+  </data>
+  <data name="TwoWay_IsActiveDisplayFormat" xml:space="preserve">
+    <value>IsActive = {0}</value>
+  </data>
+  <data name="OneTime_Title" xml:space="preserve">
+    <value>Одноразовая привязка (OneTime)</value>
+  </data>
+  <data name="OneTime_Description" xml:space="preserve">
+    <value>Значение передается только при загрузке. Изменения в ViewModel после этого не отображаются.</value>
+  </data>
+  <data name="OneTime_TextBoxLabel" xml:space="preserve">
+    <value>TextBox привязан к InitialValue с Mode=OneTime:</value>
+  </data>
+  <data name="OneTime_HintText" xml:space="preserve">
+    <value>Если вводить текст в TextBox, интерфейс больше не получает обновления из ViewModel. Изменение InitialValue после загрузки тоже не попадет на экран.</value>
+  </data>
+  <data name="OneWay_Title" xml:space="preserve">
+    <value>Односторонняя привязка (OneWay)</value>
+  </data>
+  <data name="OneWay_Description" xml:space="preserve">
+    <value>CurrentTime обновляется таймером каждую секунду. Интерфейс получает изменения только от источника (ViewModel к View).</value>
+  </data>
+  <data name="OneWay_CurrentTimeLabel" xml:space="preserve">
+    <value>Текущее время:</value>
+  </data>
+  <data name="Triggers_Title" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="Triggers_PropertyTriggerDescription" xml:space="preserve">
+    <value>1. PropertyTrigger: кнопка меняет цвет при наведении курсора (IsMouseOver).</value>
+  </data>
+  <data name="Triggers_HoverButtonText" xml:space="preserve">
+    <value>Наведи курсор</value>
+  </data>
+  <data name="Triggers_DataTriggerDescription" xml:space="preserve">
+    <value>2. DataTrigger: текст меняется при выполнении условия (CheckBox IsChecked).</value>
+  </data>
+  <data name="Triggers_ConditionCheckBoxText" xml:space="preserve">
+    <value>Включить условие</value>
+  </data>
+  <data name="Triggers_ConditionOffText" xml:space="preserve">
+    <value>Условие выключено</value>
+  </data>
+  <data name="Triggers_ConditionOnText" xml:space="preserve">
+    <value>Условие включено!</value>
+  </data>
+  <data name="Triggers_ConditionHintText" xml:space="preserve">
+    <value>(Текст и стиль зависят от состояния CheckBox.)</value>
+  </data>
+  <data name="Triggers_EventTriggerDescription" xml:space="preserve">
+    <value>3. EventTrigger: анимация при нажатии кнопки.</value>
+  </data>
+  <data name="Triggers_AnimatedButtonText" xml:space="preserve">
+    <value>Нажми для анимации</value>
+  </data>
+  <data name="Runtime_MessageTitle" xml:space="preserve">
+    <value>Локализованное сообщение</value>
+  </data>
+  <data name="Runtime_MessageText" xml:space="preserve">
+    <value>Язык интерфейса был динамически применен через RESX-ресурсы.</value>
+  </data>
 </root>

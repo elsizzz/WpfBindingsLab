@@ -104,7 +104,19 @@
     <Compile Include="ViewModels\OneWayBindingViewModel.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="ViewModels\LanguageOption.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\RelayCommand.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\TriggersViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="ViewModels\DefaultBindingViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Services\LocalizationManager.cs">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Views\DefaultBindingView.xaml.cs">
@@ -145,6 +157,9 @@
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.en.resx">
+      <DependentUpon>Resources.resx</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
