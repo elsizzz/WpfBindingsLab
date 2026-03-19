@@ -51,6 +51,12 @@
     <Reference Include="PresentationFramework" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\LocalizationLibrary\LocalizationLibrary.csproj">
+      <Project>{7DCA6232-6258-4FBE-B4D5-81131B7FC6E8}</Project>
+      <Name>LocalizationLibrary</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
     <ApplicationDefinition Include="App.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -102,6 +108,15 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="ViewModels\OneWayBindingViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\LanguageOption.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\RelayCommand.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\TriggersViewModel.cs">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="ViewModels\DefaultBindingViewModel.cs">

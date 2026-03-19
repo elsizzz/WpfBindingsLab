@@ -1,19 +1,19 @@
 using System;
 using System.Windows.Threading;
+using LocalizationLibrary;
 
 namespace WpfBindingsLab.ViewModels
 {
-    /// <summary>
-    /// ViewModel для демонстрации односторонней привязки (OneWay).
-    /// CurrentTime обновляется по таймеру.
-    /// </summary>
     public class OneWayBindingViewModel : ViewModelBase, IDisposable
     {
+        private readonly LocalizationService _localizationService;
         private string _currentTime;
         private readonly DispatcherTimer _timer;
 
         public OneWayBindingViewModel()
         {
+            _localizationService = LocalizationService.Instance;
+            _localizationService.LanguageChanged += (_, __) => RaiseLocalizationChanged();
             _currentTime = DateTime.Now.ToString("HH:mm:ss");
             _timer = new DispatcherTimer
             {
@@ -29,9 +29,20 @@ namespace WpfBindingsLab.ViewModels
             set => SetProperty(ref _currentTime, value);
         }
 
+        public string TitleText => _localizationService.GetString("OneWay.Title");
+        public string DescriptionText => _localizationService.GetString("OneWay.Description");
+        public string CurrentTimeLabel => _localizationService.GetString("OneWay.CurrentTimeLabel");
+
         public void Dispose()
         {
             _timer?.Stop();
+        }
+
+        private void RaiseLocalizationChanged()
+        {
+            OnPropertyChanged(nameof(TitleText));
+            OnPropertyChanged(nameof(DescriptionText));
+            OnPropertyChanged(nameof(CurrentTimeLabel));
         }
     }
 }
