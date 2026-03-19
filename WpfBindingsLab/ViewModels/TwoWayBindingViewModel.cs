@@ -1,30 +1,63 @@
+using WpfBindingsLab.Services;
+
 namespace WpfBindingsLab.ViewModels
 {
-    /// <summary>
-    /// ViewModel для демонстрации двухсторонней привязки.
-    /// </summary>
     public class TwoWayBindingViewModel : ViewModelBase
     {
+        private readonly DictionaryLocalizationManager _localizationManager;
         private string _userName = "Пользователь";
         private int _age = 25;
         private bool _isActive = true;
 
+        public TwoWayBindingViewModel()
+        {
+            _localizationManager = DictionaryLocalizationManager.Instance;
+        }
+
         public string UserName
         {
             get => _userName;
-            set => SetProperty(ref _userName, value);
+            set
+            {
+                if (SetProperty(ref _userName, value))
+                {
+                    OnPropertyChanged(nameof(UserNameMirrorLabel));
+                }
+            }
         }
 
         public int Age
         {
             get => _age;
-            set => SetProperty(ref _age, value);
+            set
+            {
+                if (SetProperty(ref _age, value))
+                {
+                    OnPropertyChanged(nameof(AgeDisplay));
+                }
+            }
         }
 
         public bool IsActive
         {
             get => _isActive;
-            set => SetProperty(ref _isActive, value);
+            set
+            {
+                if (SetProperty(ref _isActive, value))
+                {
+                    OnPropertyChanged(nameof(IsActiveDisplay));
+                }
+            }
+        }
+
+        public string UserNameMirrorLabel => UserName;
+        public string AgeDisplay => string.Format(_localizationManager.GetString("TwoWay.AgeDisplayFormat"), Age);
+        public string IsActiveDisplay => string.Format(_localizationManager.GetString("TwoWay.IsActiveDisplayFormat"), IsActive);
+
+        public void NotifyLanguageChanged()
+        {
+            OnPropertyChanged(nameof(AgeDisplay));
+            OnPropertyChanged(nameof(IsActiveDisplay));
         }
     }
 }

@@ -1,0 +1,44 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.WindowTitle">Лабораторная работа: MVVM и привязки</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.LanguageLabel">Язык:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.ShowMessageButton">Показать локализованное сообщение</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.DefaultBinding">Привязка по умолчанию</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.TwoWayBinding">Двухсторонняя привязка</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.OneTimeBinding">Одноразовая привязка</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.OneWayBinding">Односторонняя привязка</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.Triggers">Триггеры</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.Title">Привязка по умолчанию (Mode не указан)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.Description">Для TextBox по умолчанию используется TwoWay, для TextBlock, Slider и CheckBox - OneWay.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.TextLabel">Текст:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.NumberLabel">Число:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.FlagLabel">Флаг:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.FlagContent">Включено</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.SliderLabel">Слайдер:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.Title">Двухсторонняя привязка (TwoWay)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.UserNameLabel">Имя (TextBox, TwoWay):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.UserNameMirrorDescription">То же UserName (TextBlock, OneWay, только чтение):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.AgeLabel">Возраст (Slider):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.AgeDisplayFormat">Возраст: {0} лет</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.ActiveCheckBoxText">Активен (IsActive)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.IsActiveDisplayFormat">IsActive = {0}</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.Title">Одноразовая привязка (OneTime)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.Description">Значение передается только при загрузке. Изменения в ViewModel после этого не отображаются.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.TextBoxLabel">TextBox привязан к InitialValue с Mode=OneTime:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.HintText">Если вводить текст в TextBox, интерфейс больше не получает обновления из ViewModel. Изменение InitialValue после загрузки тоже не попадет на экран.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.Title">Односторонняя привязка (OneWay)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.Description">CurrentTime обновляется таймером каждую секунду. Интерфейс получает изменения только от источника (ViewModel к View).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.CurrentTimeLabel">Текущее время:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.Title">Триггеры</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.PropertyTriggerDescription">1. PropertyTrigger: кнопка меняет цвет при наведении курсора (IsMouseOver).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.HoverButtonText">Наведи курсор</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.DataTriggerDescription">2. DataTrigger: текст меняется при выполнении условия (CheckBox IsChecked).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionCheckBoxText">Включить условие</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionOffText">Условие выключено</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionOnText">Условие включено!</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionHintText">(Текст и стиль зависят от состояния CheckBox.)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.EventTriggerDescription">3. EventTrigger: анимация при нажатии кнопки.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.AnimatedButtonText">Нажми для анимации</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Runtime.MessageTitle">Локализованное сообщение</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Runtime.MessageText">Язык интерфейса был динамически применен через XAML ResourceDictionary.</sys:String>
+</ResourceDictionary>

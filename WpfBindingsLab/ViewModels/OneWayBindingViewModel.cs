@@ -3,10 +3,6 @@ using System.Windows.Threading;
 
 namespace WpfBindingsLab.ViewModels
 {
-    /// <summary>
-    /// ViewModel для демонстрации односторонней привязки (OneWay).
-    /// CurrentTime обновляется по таймеру.
-    /// </summary>
     public class OneWayBindingViewModel : ViewModelBase, IDisposable
     {
         private string _currentTime;
@@ -32,6 +28,10 @@ namespace WpfBindingsLab.ViewModels
         public void Dispose()
         {
             _timer?.Stop();
+        }
+
+        public void NotifyLanguageChanged()
+        {
         }
     }
 }

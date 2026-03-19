@@ -104,7 +104,19 @@
     <Compile Include="ViewModels\OneWayBindingViewModel.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="ViewModels\LanguageOption.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\RelayCommand.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\TriggersViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="ViewModels\DefaultBindingViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Services\DictionaryLocalizationManager.cs">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Views\DefaultBindingView.xaml.cs">
@@ -153,6 +165,16 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Resources\Localization\Strings.ru.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Resources\Localization\Strings.en.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

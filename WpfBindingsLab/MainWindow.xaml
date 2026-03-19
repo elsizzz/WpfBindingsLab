@@ -3,25 +3,48 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:WpfBindingsLab"
         xmlns:views="clr-namespace:WpfBindingsLab.Views"
         mc:Ignorable="d"
-        Title="Лабораторная работа: MVVM и привязки" Height="500" Width="700">
-    <TabControl>
-        <TabItem Header="Привязка по умолчанию">
-            <views:DefaultBindingView DataContext="{Binding DefaultBindingViewModel}"/>
-        </TabItem>
-        <TabItem Header="Двухсторонняя привязка">
-            <views:TwoWayBindingView DataContext="{Binding TwoWayBindingViewModel}"/>
-        </TabItem>
-        <TabItem Header="Одноразовая привязка">
-            <views:OneTimeBindingView DataContext="{Binding OneTimeBindingViewModel}"/>
-        </TabItem>
-        <TabItem Header="Односторонние привязки">
-            <views:OneWayBindingView DataContext="{Binding OneWayBindingViewModel}"/>
-        </TabItem>
-        <TabItem Header="Триггеры">
-            <views:TriggersView/>
-        </TabItem>
-    </TabControl>
+        Title="{DynamicResource Main.WindowTitle}"
+        Height="560"
+        Width="820">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" LastChildFill="False">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" VerticalAlignment="Center">
+                <TextBlock Text="{DynamicResource Main.LanguageLabel}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <ComboBox ItemsSource="{Binding Languages}"
+                          SelectedItem="{Binding SelectedLanguage}"
+                          DisplayMemberPath="DisplayName"
+                          Width="140"/>
+            </StackPanel>
+            <Button DockPanel.Dock="Right"
+                    Content="{DynamicResource Main.ShowMessageButton}"
+                    Command="{Binding ShowLocalizedMessageCommand}"
+                    Padding="12,6"/>
+        </DockPanel>
+
+        <TabControl Grid.Row="2">
+            <TabItem Header="{DynamicResource Tabs.DefaultBinding}">
+                <views:DefaultBindingView DataContext="{Binding DefaultBindingViewModel}"/>
+            </TabItem>
+            <TabItem Header="{DynamicResource Tabs.TwoWayBinding}">
+                <views:TwoWayBindingView DataContext="{Binding TwoWayBindingViewModel}"/>
+            </TabItem>
+            <TabItem Header="{DynamicResource Tabs.OneTimeBinding}">
+                <views:OneTimeBindingView DataContext="{Binding OneTimeBindingViewModel}"/>
+            </TabItem>
+            <TabItem Header="{DynamicResource Tabs.OneWayBinding}">
+                <views:OneWayBindingView DataContext="{Binding OneWayBindingViewModel}"/>
+            </TabItem>
+            <TabItem Header="{DynamicResource Tabs.Triggers}">
+                <views:TriggersView DataContext="{Binding TriggersViewModel}"/>
+            </TabItem>
+        </TabControl>
+    </Grid>
 </Window>

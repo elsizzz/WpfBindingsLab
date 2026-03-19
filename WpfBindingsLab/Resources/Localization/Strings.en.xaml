@@ -1,0 +1,44 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.WindowTitle">Lab work: MVVM and bindings</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.LanguageLabel">Language:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Main.ShowMessageButton">Show localized message</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.DefaultBinding">Default binding</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.TwoWayBinding">Two-way binding</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.OneTimeBinding">One-time binding</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.OneWayBinding">One-way binding</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Tabs.Triggers">Triggers</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.Title">Default binding (Mode is not specified)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.Description">For TextBox the default mode is TwoWay, while for TextBlock, Slider and CheckBox it is OneWay.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.TextLabel">Text:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.NumberLabel">Number:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.FlagLabel">Flag:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.FlagContent">Enabled</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Default.SliderLabel">Slider:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.Title">Two-way binding (TwoWay)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.UserNameLabel">Name (TextBox, TwoWay):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.UserNameMirrorDescription">The same UserName (TextBlock, OneWay, read-only):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.AgeLabel">Age (Slider):</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.AgeDisplayFormat">Age: {0} years</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.ActiveCheckBoxText">Active (IsActive)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TwoWay.IsActiveDisplayFormat">IsActive = {0}</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.Title">One-time binding (OneTime)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.Description">The value is transferred only once when the control is loaded. Changes in the ViewModel after that are not displayed.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.TextBoxLabel">TextBox is bound to InitialValue with Mode=OneTime:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneTime.HintText">If you type in the TextBox, the UI does not receive further updates from the ViewModel. Changes to InitialValue after loading also do not appear on screen.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.Title">One-way binding (OneWay)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.Description">CurrentTime is updated by a timer every second. The UI receives updates only from the source (ViewModel to View).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="OneWay.CurrentTimeLabel">Current time:</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.Title">Triggers</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.PropertyTriggerDescription">1. PropertyTrigger: the button changes color when the mouse is over it (IsMouseOver).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.HoverButtonText">Hover over me</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.DataTriggerDescription">2. DataTrigger: the text changes when the condition is met (CheckBox IsChecked).</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionCheckBoxText">Enable condition</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionOffText">Condition is disabled</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionOnText">Condition is enabled!</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.ConditionHintText">(The text and style depend on the CheckBox state.)</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.EventTriggerDescription">3. EventTrigger: button animation on click.</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Triggers.AnimatedButtonText">Click for animation</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Runtime.MessageTitle">Localized message</sys:String>
+    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Runtime.MessageText">The interface language was applied dynamically through the XAML ResourceDictionary.</sys:String>
+</ResourceDictionary>

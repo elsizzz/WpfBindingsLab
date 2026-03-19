@@ -1,13 +1,10 @@
 namespace WpfBindingsLab.ViewModels
 {
-    /// <summary>
-    /// ViewModel для демонстрации привязки по умолчанию (без указания Mode).
-    /// </summary>
     public class DefaultBindingViewModel : ViewModelBase
     {
         private string _text = "Текст по умолчанию";
         private int _number = 42;
-        private bool _flag = false;
+        private bool _flag;
         private double _value = 0.5;
 
         public string Text
@@ -32,6 +29,10 @@ namespace WpfBindingsLab.ViewModels
         {
             get => _value;
             set => SetProperty(ref _value, value);
+        }
+
+        public void NotifyLanguageChanged()
+        {
         }
     }
 }
